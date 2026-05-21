@@ -1,0 +1,19 @@
+# Ignore all files under logs/cvgdiff/ckpt/
+logs/cvgdiff/ckpt/
+
+# Local editor and notebook state
+.idea/
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Python caches
+__pycache__/
+**/__pycache__/
+*.py[cod]
+
+# Build artifacts
+build/
+dist/
+objs/
+*.egg
+*.egg-info/
